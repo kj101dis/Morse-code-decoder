@@ -16,7 +16,7 @@ I made this because I am very fond of learning Morse code. I used to know it, bu
 <img width="293" height="417" alt="Screenshot 2026-11-08 4 07 17 PM" src="https://github.com/user-attachments/assets/399a000d-2156-4dcf-904a-c94084401b13" />
 
 
-<img width="601" height="388" alt="Screenshot 2026-11-08 4 04 46 PM" src="https://github.com/user-attachments/assets/98e3d0ec-351d-4c61-940c-f495f686220f" />
+-<img width="547" height="574" alt="Screenshot 2026-12-05 1 22 24 PM" src="https://github.com/user-attachments/assets/c42fee98-a963-438d-897f-a933b9b946c8" />
 
 
 
