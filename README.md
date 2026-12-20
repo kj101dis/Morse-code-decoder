@@ -6,7 +6,7 @@ The Morse Code Decoder is a handheld device that turns taps into letters in real
 
 
 
-## why i mde it
+## why i made it
 I made this because I am very fond of learning Morse code. I used to know it, but I had forgotten a lot of it over time. Building this decoder was my way to practice and relearn it hands on, and having a real device to tap out dots and dashes makes learning it much more fun than just reading about it.
 
 
