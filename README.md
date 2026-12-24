@@ -11,13 +11,12 @@ I made this because I am very fond of learning Morse code. I used to know it, bu
 
 
 ### pics
-<img width="487" height="294" alt="Screenshot 2026-11-08 4 07 25 PM" src="https://github.com/user-attachments/assets/3c8f733c-7fec-46b3-9e97-aa45ce78a5ff" />
 
-<img width="293" height="417" alt="Screenshot 2026-11-08 4 07 17 PM" src="https://github.com/user-attachments/assets/399a000d-2156-4dcf-904a-c94084401b13" />
+<img width="201" height="288" alt="Screenshot 2026-12-23 at 8 22 24 PM" src="https://github.com/user-attachments/assets/c50f4552-e601-4ca9-82f3-eb1417433d94" />
 
+<img width="245" height="181" alt="Screenshot 2026-12-23 at 8 23 23 PM" src="https://github.com/user-attachments/assets/7ba12f49-a40f-4e3a-ae72-2daa1925161b" />
 
--<img width="547" height="574" alt="Screenshot 2026-12-05 1 22 24 PM" src="https://github.com/user-attachments/assets/c42fee98-a963-438d-897f-a933b9b946c8" />
-
+<img width="719" height="499" alt="image" src="https://github.com/user-attachments/assets/b7b5cd92-3907-4b1c-971f-84334c035699" />
 
 
 ##BOM
